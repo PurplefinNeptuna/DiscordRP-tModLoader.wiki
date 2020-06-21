@@ -7,7 +7,7 @@ Before DiscordRP can detect your content, you should have your own Discord App f
 2. Add Images to your Discord app assets named `atk_magic`, `atk_melee`, `atk_range`, `atk_summon`, `atk_throw` using this [images](https://github.com/PurplefinNeptuna/DiscordRP-tModLoader/tree/master/AssetImage) or using your own custom image.
 
 ## Available Mod.Call Commands
-All parameters are required unles stated otherwise.
+All parameters are required unless stated otherwise.
 <table>
     <thead>
         <tr>
