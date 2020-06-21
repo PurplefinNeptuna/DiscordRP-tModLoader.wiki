@@ -1,11 +1,13 @@
-This mod currently supports adding your own Discord App for your own mod Rich Presence.
+This mod currently supports adding your own Discord App for your own mod Rich Presence.  
+**It's recommended to use mod.Call in `PostSetupContent`.**
 ## Add New Discord App ID to DiscordRP
 Before DiscordRP can detect your content, you should have your own Discord App for your mod.
 ### Requirements
 1. [Discord App](https://discord.com/developers/applications) for the Rich Presence.
-2. Add Images to your assets named `atk_magic`, `atk_melee`, `atk_range`, `atk_summon`, `atk_throw` using this [images](https://github.com/PurplefinNeptuna/DiscordRP-tModLoader/tree/master/AssetImage) or using your own custom image.
+2. Add Images to your Discord app assets named `atk_magic`, `atk_melee`, `atk_range`, `atk_summon`, `atk_throw` using this [images](https://github.com/PurplefinNeptuna/DiscordRP-tModLoader/tree/master/AssetImage) or using your own custom image.
 
 ## Available Mod.Call Commands
+All parameters are required unles stated otherwise.
 <table>
     <thead>
         <tr>
