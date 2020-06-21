@@ -5,7 +5,7 @@ You can also override the main menu status, but because there can be only one st
 2. your preferred image asset key (recommended using "mod_" prefix)
 3. DM me on [Discord](https://discordapp.com/users/193785327343632384/) your image and the desired key
 
-### Menu Override Command
+### Menu Override Mod Call
 <table>
     <thead>
         <tr>
